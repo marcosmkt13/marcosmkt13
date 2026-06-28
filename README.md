@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Marcos Vinícius 👋
 
-### Estudante de Engenharia de Software · Front-end · Cybersegurança · Bancário
+### Estudante de Engenharia de Software · Full Stack · Cybersegurança ·
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcosviniciusf2546/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
