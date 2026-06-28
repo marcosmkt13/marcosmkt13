@@ -17,10 +17,10 @@
 Sou estudante de **Engenharia de Software (5º semestre)** com background no setor bancário como **Executivo de Contas PJ**. Essa combinação me deu uma visão única: entendo os desafios reais de segurança e tecnologia dentro de instituições financeiras — e quero estar do lado de quem **constrói e protege** esses sistemas.
 
 - 🔐 Estudando **Cybersegurança** com foco em ambientes financeiros
-- 💻 Desenvolvendo projetos em **Front-end** (HTML, CSS, Python)
+- 💻 Desenvolvendo projetos em **Full Stack** (HTML, CSS, Python)
 - 🏦 Anos de experiência no **setor bancário** — entendo o negócio por dentro
 - 📍 Três Lagoas - MS | Buscando oportunidades em **São Paulo ou Paraná**
-- 🎯 Aberto para **estágio em Front-end ou Cybersegurança**
+- 🎯 Aberto para **estágio em Full Stack ou Cybersegurança**
 
 ---
 
